@@ -63,6 +63,7 @@ DOMAIN-SUFFIX,ctlcdn.com,DIRECT
 DOMAIN-SUFFIX,ctlcdn.net,DIRECT
 DOMAIN-SUFFIX,ctmcdn.cn,DIRECT
 DOMAIN-SUFFIX,ctmcdn.com,DIRECT
+DOMAIN-SUFFIX,ctmcdn.net,DIRECT
 DOMAIN-SUFFIX,ctxcdn.cn,DIRECT
 DOMAIN-SUFFIX,ctxcdn.com,DIRECT
 DOMAIN-SUFFIX,ctxcdn.net,DIRECT
@@ -208,3 +209,7 @@ DOMAIN-SUFFIX,qingcloud.com,DIRECT
 # ========== Apple 中国 ==========
 DOMAIN-SUFFIX,icloud.com.cn,DIRECT
 DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
+
+# ========== 光鸭云盘 / 光鸭播放 CDN ==========
+DOMAIN-SUFFIX,guangyapan.com,DIRECT
+DOMAIN-SUFFIX,guangyacdn.com,DIRECT
