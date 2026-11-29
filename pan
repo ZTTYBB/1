@@ -63,7 +63,6 @@ DOMAIN-SUFFIX,ctlcdn.com,DIRECT
 DOMAIN-SUFFIX,ctlcdn.net,DIRECT
 DOMAIN-SUFFIX,ctmcdn.cn,DIRECT
 DOMAIN-SUFFIX,ctmcdn.com,DIRECT
-DOMAIN-SUFFIX,ctmcdn.net,DIRECT
 DOMAIN-SUFFIX,ctxcdn.cn,DIRECT
 DOMAIN-SUFFIX,ctxcdn.com,DIRECT
 DOMAIN-SUFFIX,ctxcdn.net,DIRECT
@@ -213,3 +212,27 @@ DOMAIN-SUFFIX,icloud-content.com.cn,DIRECT
 # ========== 光鸭云盘 / 光鸭播放 CDN ==========
 DOMAIN-SUFFIX,guangyapan.com,DIRECT
 DOMAIN-SUFFIX,guangyacdn.com,DIRECT
+
+# ========== UC 网盘 ==========
+DOMAIN-SUFFIX,drive.uc.cn,DIRECT
+DOMAIN-SUFFIX,pc-api.uc.cn,DIRECT
+DOMAIN-SUFFIX,pds.uc.cn,DIRECT
+DOMAIN-SUFFIX,open-api-drive.uc.cn,DIRECT
+
+# ========== 华为云空间 ==========
+DOMAIN-SUFFIX,dbank.com,DIRECT
+DOMAIN-SUFFIX,dbankcloud.com,DIRECT
+DOMAIN-SUFFIX,dbankcloud.cn,DIRECT
+DOMAIN-SUFFIX,dbankcdn.com,DIRECT
+DOMAIN-SUFFIX,dbankcdn.cn,DIRECT
+DOMAIN-SUFFIX,hicloud.com,DIRECT
+
+# ========== WPS / 金山云盘 ==========
+DOMAIN-SUFFIX,drive.wps.cn,DIRECT
+DOMAIN-SUFFIX,kdocs.cn,DIRECT
+DOMAIN-SUFFIX,wpscdn.cn,DIRECT
+DOMAIN-SUFFIX,365.kdocs.cn,DIRECT
+
+# ========== 联想乐云 / 联想个人云分享 ==========
+DOMAIN-SUFFIX,lecloud.lenovo.com,DIRECT
+DOMAIN-SUFFIX,siot-share.lenovo.com.cn,DIRECT
